@@ -1,0 +1,17 @@
+A=1
+B=5
+C=2
+D=1
+
+A==B 
+# O resultado será true ou false
+B>A
+# O resultado será true ou false
+A<B
+# O resultado será true ou false
+A==D
+# O resultado será true ou false
+B>=A
+# O resultado será true ou false
+D!=A
+# O resultado será true ou false
